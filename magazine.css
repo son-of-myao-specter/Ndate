@@ -1,0 +1,426 @@
+/* =========================================
+   NOORY — DIGITAL MEMORY MAGAZINE
+   NOORY — يوم مع ملكتي ❤️ (11 صفحة)
+========================================= */
+
+.magazine-scene {
+  direction: rtl;
+  width: 100%;
+  padding: 6px 0 26px;
+  animation: magSceneAppear 0.55s ease;
+}
+
+@keyframes magSceneAppear {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.magazine-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.magazine-brand {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #a66978;
+  font-weight: bold;
+}
+
+.magazine-header h2 {
+  color: #583a44;
+  font-size: 24px;
+  margin: 6px 0 6px;
+}
+
+.magazine-header p {
+  font-size: 12px;
+  color: #8c7279;
+  margin: 0;
+  line-height: 1.8;
+}
+
+.magazine-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: #7c6169;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.magazine-print-btn {
+  border: none;
+  border-radius: 11px;
+  padding: 9px 14px;
+  background: linear-gradient(135deg, #6e4a58, #a65d72);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(110, 74, 88, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.magazine-print-btn:hover {
+  transform: translateY(-1px);
+}
+
+.magazine-book {
+  width: 100%;
+  min-height: 495px;
+}
+
+.magazine-page {
+  position: relative;
+  min-height: 495px;
+  padding: 20px 18px 22px;
+  background: #fffdf9;
+  border: 1px solid #e6d7cb;
+  border-radius: 8px 20px 20px 8px;
+  box-shadow: 0 12px 28px rgba(82, 54, 62, 0.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  animation: magPageSlide 0.36s ease both;
+}
+
+@keyframes magPageSlide {
+  from {
+    opacity: 0.25;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.mag-page-top,
+.mag-page-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #9c7f77;
+  padding-bottom: 6px;
+}
+
+.mag-page-bottom {
+  padding-top: 10px;
+  padding-bottom: 0;
+  border-top: 1px solid #efe3d8;
+}
+
+.mag-page-body {
+  text-align: center;
+  padding: 10px 4px;
+  margin: auto 0;
+}
+
+.mag-page-kicker {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #a65d72;
+  background: #fdf0f4;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.mag-page-body h3 {
+  color: #573943;
+  font-size: 22px;
+  line-height: 1.5;
+  margin: 4px 0 12px;
+}
+
+.mag-page-body p {
+  color: #6f595f;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0 0 12px;
+}
+
+/* Cover & Visual Frames */
+
+.mag-cover-box {
+  padding: 18px 12px;
+  border-radius: 20px;
+  background: linear-gradient(155deg, #2d233d, #6b4354 58%, #d4969e 100%);
+  color: #fff8f2;
+  margin-bottom: 14px;
+  border: 1px solid #e3c2b8;
+}
+
+.mag-cover-couple-img {
+  display: block;
+  width: min(86%, 220px);
+  height: 165px;
+  object-fit: contain;
+  margin: 8px auto 12px;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.3));
+}
+
+.mag-cover-motto {
+  font-family: Georgia, serif;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #f3d7b6;
+  margin-bottom: 6px;
+}
+
+.mag-cover-title {
+  font-size: 23px;
+  font-weight: bold;
+  margin: 4px 0;
+}
+
+.mag-cover-sub {
+  font-size: 13px;
+  color: #ffe8ee;
+  margin-bottom: 8px;
+}
+
+.mag-cover-date {
+  display: inline-block;
+  font-size: 11px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff6ea;
+}
+
+.mag-chars-pair {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 12px;
+  min-height: 168px;
+  margin: 8px auto 14px;
+  padding: 10px 8px 4px;
+  border-radius: 18px;
+  background: linear-gradient(155deg, #fdf3f5, #f6efe7);
+  border: 1px solid #ead8de;
+}
+
+.mag-char-photo {
+  display: block;
+  width: min(40%, 120px);
+  height: 158px;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 6px 10px rgba(75, 53, 52, 0.15));
+}
+
+.mag-quote-banner {
+  padding: 14px 12px;
+  border-radius: 16px;
+  background: #fdf3f5;
+  border-right: 4px solid #c97d88;
+  color: #6b4350;
+  font-size: 15px;
+  line-height: 1.85;
+  margin-bottom: 12px;
+}
+
+.mag-info-card {
+  text-align: right;
+  padding: 13px 14px;
+  border-radius: 15px;
+  background: #fcf7f2;
+  border: 1px solid #e8d8c8;
+  margin-bottom: 12px;
+  font-size: 12px;
+  color: #5b434b;
+  line-height: 1.8;
+}
+
+.mag-info-card div {
+  margin-bottom: 5px;
+}
+
+.mag-info-card div:last-child {
+  margin-bottom: 0;
+}
+
+.mag-sig-preview {
+  display: block;
+  max-width: 190px;
+  max-height: 68px;
+  margin: 8px auto 4px;
+  border: 1px solid #e5d4c6;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 4px;
+}
+
+.mag-symbolic-note {
+  font-size: 11px !important;
+  color: #8f6b75 !important;
+  background: #f9eff2;
+  padding: 8px 10px;
+  border-radius: 11px;
+}
+
+.mag-selfie-img {
+  display: block;
+  width: min(88%, 220px);
+  height: 150px;
+  object-fit: contain;
+  margin: 8px auto 10px;
+  border-radius: 12px;
+  border: 5px solid #ffffff;
+  box-shadow: 0 6px 16px rgba(82, 54, 62, 0.16);
+}
+
+.mag-final-closing {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  background: #fdf1f5;
+  color: #7a4658;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Navigation Controls */
+
+.magazine-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.magazine-navigation > button {
+  border: none;
+  border-radius: 11px;
+  padding: 10px 14px;
+  background: #76515f;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.magazine-navigation > button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.magazine-dots {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.magazine-dots button {
+  width: 9px;
+  height: 9px;
+  border: none;
+  border-radius: 50%;
+  background: #e2ccd2;
+  padding: 0;
+  cursor: pointer;
+}
+
+.magazine-dots button.mag-dot-active {
+  background: #9c566c;
+  transform: scale(1.25);
+}
+
+.magazine-hint {
+  text-align: center;
+  color: #967c83;
+  font-size: 11px;
+  margin-top: 12px;
+}
+
+/* Dedicated All-11-Pages Print & PDF Export Container */
+
+.magazine-print-container {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  body.printing-magazine {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body.printing-magazine > *:not(.magazine-print-container) {
+    display: none !important;
+  }
+
+  body.printing-magazine .magazine-print-container {
+    display: block !important;
+    direction: rtl;
+    width: 100%;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body.printing-magazine .magazine-print-container * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    animation: none !important;
+  }
+
+  body.printing-magazine .magazine-print-container .magazine-page {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 265mm;
+    max-height: 270mm;
+    margin: 0;
+    padding: 14mm 12mm;
+    box-shadow: none;
+    border: 1px solid #ddd;
+    border-radius: 0;
+    break-after: page;
+    page-break-after: always;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  body.printing-magazine .magazine-print-container .magazine-page:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .magazine-page {
+    min-height: 455px;
+    padding: 16px 13px 18px;
+  }
+
+  .mag-char-photo {
+    height: 136px;
+    width: 44%;
+  }
+}

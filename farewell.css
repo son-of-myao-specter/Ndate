@@ -1,0 +1,523 @@
+/* =========================================
+   NOORY — FAREWELL SCENE
+   لحظة الوداع أمام منزل نور
+========================================= */
+
+.farewell-scene {
+  direction: rtl;
+  width: 100%;
+  padding: 6px 0 25px;
+  animation: farewellAppear 0.6s ease;
+}
+
+@keyframes farewellAppear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.farewell-header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.farewell-kicker {
+  display: block;
+  color: #a86c7c;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 6px;
+}
+
+.farewell-header h2 {
+  color: #5e3d48;
+  font-size: 25px;
+  margin: 6px 0 8px;
+}
+
+.farewell-header p {
+  color: #846a72;
+  font-size: 13px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* Evening Scene Outside Noor's House */
+
+.farewell-illustration {
+  position: relative;
+  min-height: 275px;
+  border-radius: 24px;
+  overflow: hidden;
+  padding: 14px 12px 12px;
+  margin-bottom: 20px;
+  background:
+    radial-gradient(circle at 78% 20%, rgba(255, 224, 156, 0.35), transparent 42%),
+    radial-gradient(circle at 28% 46%, rgba(255, 198, 138, 0.28), transparent 48%),
+    linear-gradient(180deg, #1d2442 0%, #3e3a5c 52%, #7d5862 100%);
+  border: 1px solid rgba(235, 199, 178, 0.35);
+  box-shadow: 0 14px 28px rgba(29, 36, 66, 0.24);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.farewell-sky {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.farewell-evening-tag {
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(255, 246, 232, 0.16);
+  color: #fff3e4;
+  font-size: 11px;
+  border: 1px solid rgba(255, 235, 205, 0.28);
+}
+
+.farewell-moon-svg {
+  width: 28px;
+  height: 28px;
+}
+
+.farewell-house-row {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 6px 4px;
+}
+
+.farewell-house-svg {
+  width: 96px;
+  height: 86px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 8px 12px rgba(12, 14, 28, 0.4));
+}
+
+.farewell-stage-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 8px;
+  min-height: 185px;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.farewell-stage-visual.farewell-step-transition {
+  animation: farewellStepFade 0.45s ease both;
+}
+
+@keyframes farewellStepFade {
+  from {
+    opacity: 0.45;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.farewell-char-img {
+  display: block;
+  width: min(44%, 126px);
+  height: 175px;
+  object-fit: contain;
+  object-position: bottom center;
+  user-select: none;
+  -webkit-user-drag: none;
+  filter: drop-shadow(0 8px 12px rgba(14, 12, 24, 0.38));
+}
+
+.farewell-couple-pose-img {
+  display: block;
+  width: min(88%, 220px);
+  height: 176px;
+  object-fit: contain;
+  object-position: bottom center;
+  user-select: none;
+  -webkit-user-drag: none;
+  filter: drop-shadow(0 10px 14px rgba(14, 12, 24, 0.42));
+}
+
+.farewell-heart {
+  font-size: 20px;
+  color: #ffe4ec;
+  align-self: center;
+  animation: farewellHeartPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes farewellHeartPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+}
+
+.farewell-ground {
+  position: relative;
+  z-index: 1;
+  height: 18px;
+  margin: 4px -12px -12px;
+  background: linear-gradient(180deg, #3c484c 0%, #263135 100%);
+  border-top: 2px solid rgba(255, 224, 186, 0.25);
+}
+
+/* Farewell Sequence Steps */
+
+.farewell-moments {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.farewell-moment {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 17px;
+  background: #fffdfb;
+  border: 1px solid #eedce2;
+  transition: all 0.25s ease;
+}
+
+.farewell-moment.moment-completed {
+  background: #fff4f7;
+  border-color: #d69fae;
+}
+
+.moment-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #f9e8ed;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.moment-icon img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  object-position: top center;
+}
+
+.moment-content {
+  flex: 1;
+}
+
+.moment-content h3 {
+  font-size: 14px;
+  color: #63414c;
+  margin: 0 0 4px;
+}
+
+.moment-content p {
+  color: #8f757d;
+  font-size: 11px;
+  margin: 0 0 8px;
+}
+
+.moment-content button {
+  border: none;
+  border-radius: 10px;
+  padding: 8px 14px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #a65d72, #c47c90);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.moment-content button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Instant Camera Selfie Section */
+
+.selfie-section {
+  margin-top: 22px;
+  padding: 17px 14px;
+  border-radius: 22px;
+  background: #fbf1f4;
+  border: 1px solid #ead4db;
+}
+
+.selfie-heading {
+  text-align: center;
+}
+
+.selfie-heading h3 {
+  color: #63414c;
+  font-size: 17px;
+  margin: 4px 0 5px;
+}
+
+.selfie-heading p {
+  color: #8f757d;
+  font-size: 12px;
+  margin: 0;
+}
+
+.selfie-frame {
+  position: relative;
+  min-height: 220px;
+  margin: 15px 0 12px;
+  padding: 14px 12px 16px;
+  border-radius: 12px;
+  border: 9px solid #ffffff;
+  background: linear-gradient(155deg, #f5dfe6, #fff8f4);
+  box-shadow: 0 10px 24px rgba(96, 58, 70, 0.16);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+}
+
+.selfie-flash-overlay {
+  position: absolute;
+  inset: 0;
+  background: #ffffff;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.selfie-captured .selfie-flash-overlay {
+  animation: farewellCameraFlash 0.65s ease;
+}
+
+@keyframes farewellCameraFlash {
+  0% { opacity: 0; }
+  25% { opacity: 0.92; }
+  100% { opacity: 0; }
+}
+
+.selfie-characters {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 145px;
+}
+
+.selfie-couple-photo {
+  display: block;
+  width: min(92%, 230px);
+  height: 146px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.selfie-caption {
+  position: relative;
+  z-index: 2;
+  color: #5e3d48;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+  padding: 4px 10px;
+}
+
+.selfie-date {
+  position: relative;
+  z-index: 2;
+  color: #9e7a85;
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-top: 4px;
+}
+
+#selfieCaptionInput {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #e3cbd3;
+  border-radius: 12px;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+  color: #5e3d48;
+  outline: none;
+}
+
+#selfieCaptionInput:focus {
+  border-color: #b87488;
+  box-shadow: 0 0 0 3px rgba(184, 116, 136, 0.14);
+}
+
+#selfieButton {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  padding: 13px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #a65d72, #c47c90);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#selfieButton:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+#selfieFeedback {
+  color: #944d63;
+  font-size: 11px;
+  text-align: center;
+  margin: 8px 0 0;
+  min-height: 18px;
+}
+
+/* Ending & Memory Album Transition */
+
+.farewell-ending {
+  text-align: center;
+  padding: 20px 14px;
+  margin: 18px 0 12px;
+  border-radius: 20px;
+  background: linear-gradient(155deg, #fff8f9, #f7eef2);
+  border: 1px solid #ebd7de;
+}
+
+.farewell-ending h3 {
+  color: #63414c;
+  font-size: 18px;
+  margin: 4px 0 6px;
+}
+
+.farewell-ending p {
+  color: #876c74;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.8;
+}
+
+#magazineButton {
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+  padding: 15px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #694855, #b06e82);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(105, 72, 85, 0.22);
+  transition: transform 0.2s ease;
+}
+
+#magazineButton:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+#magazineButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.farewell-progress {
+  text-align: center;
+  color: #94747d;
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .farewell-house-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .farewell-house-svg {
+    width: 82px;
+    height: 74px;
+  }
+
+  .farewell-char-img {
+    height: 148px;
+    width: 45%;
+  }
+}
+
+.farewell-dialogue-card {
+  padding: 13px 14px;
+  border-radius: 18px;
+  background: #fff8fa;
+  border: 1px solid #ead4dc;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.farewell-dialogue-line {
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: #ffffff;
+  border-right: 3px solid #c97d88;
+}
+
+.farewell-speaker-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: bold;
+  color: #9e4f68;
+  margin-bottom: 3px;
+}
+
+.farewell-dialogue-line p {
+  margin: 0;
+  font-size: 13px;
+  color: #5b3b46;
+  line-height: 1.8;
+}
+
+.farewell-final-solo-screen {
+  min-height: 240px;
+  padding: 36px 20px;
+  margin: 12px 0 18px;
+  border-radius: 24px;
+  background: linear-gradient(155deg, #251d36, #4b334e 58%, #7a4b5c 100%);
+  border: 1px solid rgba(235, 205, 185, 0.35);
+  box-shadow: 0 14px 30px rgba(37, 29, 54, 0.24);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  animation: farewellAppear 0.65s ease;
+}
+
+.farewell-final-solo-quote {
+  margin: 0;
+  color: #fff6f2;
+  font-size: 21px;
+  font-weight: bold;
+  line-height: 1.9;
+}

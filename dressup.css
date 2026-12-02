@@ -1,0 +1,433 @@
+/* =========================================
+   NOORY — DRESS UP SCENE
+========================================= */
+
+.dressup-scene {
+  direction: rtl;
+  width: 100%;
+  padding: 6px 0 24px;
+  animation: dressupAppear 0.55s ease;
+}
+
+@keyframes dressupAppear {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dressup-header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.dressup-kicker {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #b8838f;
+  margin-bottom: 6px;
+}
+
+.dressup-header h2 {
+  font-size: 24px;
+  color: #5e3f49;
+  margin: 4px 0 8px;
+}
+
+.dressup-header p {
+  font-size: 13px;
+  color: #8f777d;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Side-by-side Live Preview Card */
+
+.dressup-preview-card {
+  position: relative;
+  padding: 16px 14px 14px;
+  margin-bottom: 22px;
+  border-radius: 22px;
+  background: linear-gradient(155deg, #fff8f7, #f7ece8 60%, #f1ece2);
+  border: 1px solid #ead8d2;
+  box-shadow: 0 10px 26px rgba(135, 92, 102, 0.08);
+}
+
+.dressup-preview-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.dressup-preview-title {
+  font-size: 12px;
+  font-weight: bold;
+  color: #77515c;
+}
+
+.dressup-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  background: #f5e5e8;
+  color: #9e5a6d;
+  border: 1px solid #e7ccd3;
+  transition: all 0.25s ease;
+}
+
+.dressup-status-badge.is-saved {
+  background: #eaf4ea;
+  color: #3f7347;
+  border-color: #c5dfc7;
+}
+
+.dressup-preview-stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  align-items: end;
+  min-height: 245px;
+  padding: 12px 8px 6px;
+  border-radius: 18px;
+  background: radial-gradient(
+    circle at 50% 85%,
+    rgba(229, 187, 194, 0.28),
+    rgba(255, 255, 255, 0.65) 70%
+  );
+  border: 1px dashed #e5cfd3;
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.dressup-preview-stage.trying-on {
+  transform: scale(1.015);
+  box-shadow: 0 0 0 3px rgba(201, 125, 136, 0.22);
+}
+
+.dressup-preview-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  text-align: center;
+  gap: 6px;
+}
+
+.dressup-preview-figure {
+  width: 100%;
+  height: 195px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.dressup-preview-img {
+  width: min(92%, 155px);
+  height: 192px;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 8px 12px rgba(75, 53, 52, 0.14));
+  animation: dressupCharacterSwap 0.38s ease both;
+}
+
+@keyframes dressupCharacterSwap {
+  from {
+    opacity: 0.35;
+    transform: translateY(8px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.dressup-preview-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 5px 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #eedde0;
+  width: 92%;
+}
+
+.dressup-preview-meta strong {
+  font-size: 12px;
+  color: #5e3f49;
+}
+
+.dressup-preview-meta span {
+  font-size: 10px;
+  color: #9e6b78;
+}
+
+/* Outfit Selection Sections */
+
+.dressup-section {
+  margin-bottom: 22px;
+}
+
+.dressup-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.dressup-section-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.dressup-section-num {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: #f5e6ea;
+  color: #a65d6a;
+  font-size: 12px;
+  font-weight: bold;
+  display: grid;
+  place-items: center;
+}
+
+.dressup-section-title h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #5e3f49;
+}
+
+.dressup-current-tag {
+  font-size: 11px;
+  color: #9b7a82;
+  background: #fbf4f2;
+  border: 1px solid #eadad6;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.dressup-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.dressup-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 7px;
+  padding: 11px 8px 12px;
+  border-radius: 16px;
+  border: 1px solid #ebdcd7;
+  background: #fffdfb;
+  color: #5e3f49;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+.dressup-card:hover {
+  transform: translateY(-2px);
+  border-color: #d69aa6;
+  background: #fff7f7;
+  box-shadow: 0 7px 18px rgba(166, 93, 106, 0.1);
+}
+
+.dressup-card.is-chosen {
+  border-color: #b86c7c;
+  background: linear-gradient(160deg, #fff3f5, #fdf8f5);
+  box-shadow: 0 0 0 2px rgba(184, 108, 124, 0.18), 0 8px 18px rgba(166, 93, 106, 0.12);
+}
+
+.dressup-card-thumb {
+  width: 100%;
+  height: 92px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #f8eceb, #f3ede4);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  padding-top: 4px;
+}
+
+.dressup-card-thumb img {
+  width: 78px;
+  height: 88px;
+  object-fit: contain;
+  object-position: bottom center;
+  transition: transform 0.25s ease;
+}
+
+.dressup-card:hover .dressup-card-thumb img,
+.dressup-card.is-chosen .dressup-card-thumb img {
+  transform: scale(1.05);
+}
+
+.dressup-card strong {
+  font-size: 12px;
+  color: #5b3d47;
+  line-height: 1.4;
+}
+
+.dressup-card small {
+  font-size: 10px;
+  color: #967c82;
+  line-height: 1.4;
+}
+
+.dressup-card-check {
+  font-size: 10px;
+  font-weight: bold;
+  color: #a65d6a;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #f7e6ea;
+}
+
+.dressup-card.is-chosen .dressup-card-check {
+  background: #a65d6a;
+  color: #fff;
+}
+
+/* Action Controls */
+
+.dressup-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 16px;
+  border-radius: 20px;
+  background: #fbf2f3;
+  border: 1px solid #edd9de;
+}
+
+.dressup-action-row {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 10px;
+}
+
+.dressup-try-btn {
+  border: 1px solid #d49aa7;
+  border-radius: 14px;
+  padding: 13px 12px;
+  background: #ffffff;
+  color: #8f4f5e;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dressup-try-btn:hover {
+  background: #fff5f7;
+  border-color: #b86c7c;
+}
+
+.dressup-confirm-btn {
+  border: none;
+  border-radius: 14px;
+  padding: 13px 14px;
+  background: linear-gradient(135deg, #a65d6a, #c97d88);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 7px 18px rgba(166, 93, 106, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dressup-confirm-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 9px 22px rgba(166, 93, 106, 0.28);
+}
+
+.dressup-continue-btn {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #6d4c58, #9c6273);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.25s ease, transform 0.2s ease;
+}
+
+.dressup-continue-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.dressup-feedback {
+  min-height: 20px;
+  margin: 2px 0 0;
+  text-align: center;
+  font-size: 12px;
+  color: #8f4f5e;
+  line-height: 1.7;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .dressup-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .dressup-preview-stage {
+    min-height: 215px;
+    gap: 6px;
+  }
+
+  .dressup-preview-figure {
+    height: 165px;
+  }
+
+  .dressup-preview-img {
+    height: 162px;
+  }
+
+  .dressup-action-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .dressup-card {
+    padding: 9px 6px 10px;
+  }
+
+  .dressup-card-thumb {
+    height: 80px;
+  }
+
+  .dressup-card-thumb img {
+    width: 68px;
+    height: 76px;
+  }
+}

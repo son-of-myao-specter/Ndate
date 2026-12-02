@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F7F0E8">
+    <meta name="description" content="NOORY — يوم خاص مليء بالتفاصيل والذكريات الجميلة.">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/noory-192.png">
+    <link rel="apple-touch-icon" href="assets/icons/noory-180.png">
+
+    <title>NOORY — يوم مع ملكتي ❤️</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dressup.css">
+    <link rel="stylesheet" href="aden-cisterns.css">
+    <link rel="stylesheet" href="waffles.css">
+    <link rel="stylesheet" href="ohwow.css">
+    <link rel="stylesheet" href="supermarket.css">
+    <link rel="stylesheet" href="cinema.css">
+    <link rel="stylesheet" href="restaurant-joke.css">
+    <link rel="stylesheet" href="luxury-restaurant.css">
+    <link rel="stylesheet" href="flowers.css">
+    <link rel="stylesheet" href="farewell.css">
+    <link rel="stylesheet" href="magazine.css">
+    <link rel="stylesheet" href="characters.css">
+    <link rel="stylesheet" href="character-manager.css">
+</head>
+
+<body>
+
+    <div class="ambient-background">
+        <div class="ambient-orb orb-one"></div>
+        <div class="ambient-orb orb-two"></div>
+        <div class="ambient-orb orb-three"></div>
+    </div>
+
+    <!-- HEADER -->
+
+    <header class="topbar">
+
+        <div class="brand">
+
+            <div class="brand-symbol">
+                N
+            </div>
+
+            <div class="brand-info">
+
+                <h2>NOORY</h2>
+
+                <span>
+                    يوم مع ملكتي ❤️
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="top-actions">
+
+            <button
+                id="soundToggle"
+                class="icon-button"
+                aria-label="التحكم بالصوت"
+            >
+                ♫
+            </button>
+
+            <button
+                id="resetButton"
+                class="icon-button"
+                aria-label="إعادة البداية"
+            >
+                ↻
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN EXPERIENCE -->
+
+    <main class="main-container">
+
+        <section
+            class="story-container"
+            id="storyContainer"
+        >
+
+            <!-- PROGRESS -->
+
+            <div class="story-progress">
+
+                <span
+                    id="sceneCounter"
+                    class="scene-counter"
+                >
+                    حكاية جديدة
+                </span>
+
+                <div class="progress-track">
+
+                    <div
+                        class="progress-fill"
+                        id="progressFill"
+                    >
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- VISUAL AREA -->
+
+            <div
+                class="scene-visual"
+                id="sceneVisual"
+            >
+
+                <div class="visual-decoration">
+
+                    <div class="visual-circle circle-large"></div>
+
+                    <div class="visual-circle circle-small"></div>
+
+                </div>
+
+                <div
+                    id="characterStage"
+                    class="character-stage"
+                >
+
+                    <!--
+                    CHARACTER ASSETS WILL BE INTEGRATED
+                    IN A SEPARATE PHASE.
+                    -->
+
+                </div>
+
+                <div
+                    id="visualCaption"
+                    class="visual-caption"
+                >
+                    حكاية لنا، على مهل.
+                </div>
+
+            </div>
+
+
+            <!-- STORY CONTENT -->
+
+            <div class="story-content">
+
+                <span
+                    class="story-eyebrow"
+                    id="storyEyebrow"
+                >
+                    إلى ملكتي
+                </span>
+
+                <h1
+                    id="storyTitle"
+                >
+                    ممكن اخذك على ديت يا ملكتي؟
+                </h1>
+
+                <p
+                    id="storyText"
+                >
+                    اليوم ما يشبه أي يوم...
+                    لأن تفاصيله الصغيرة كلها بتكون لنا.
+                </p>
+
+
+                <!-- DYNAMIC CHOICES -->
+
+                <div
+                    id="choiceContainer"
+                    class="choice-container"
+                >
+                </div>
+
+
+                <!-- DYNAMIC INPUT -->
+
+                <div
+                    id="inputContainer"
+                    class="input-container"
+                >
+                </div>
+
+
+                <div
+                    id="specialSceneContainer"
+                    class="special-scene-container"
+                >
+                </div>
+
+
+                <!-- FOOTER CONTROLS -->
+
+                <div class="story-footer">
+
+                    <button
+                        id="backButton"
+                        class="back-button"
+                        disabled
+                    >
+                        ← رجوع
+                    </button>
+
+                    <span
+                        id="storyHint"
+                        class="story-hint"
+                    >
+                        اختاري كيف تبدأ حكايتنا
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>
+            صُنعت بحب، لتُعاش لحظةً لحظةً
+            <span>♡</span>
+        </p>
+
+    </footer>
+
+
+    <!-- CORE FILES -->
+
+    <script src="dialogues.js"></script>
+    <script src="scenes.js"></script>
+    <script src="state.js"></script>
+    <script src="audio.js"></script>
+    <script src="contract.js"></script>
+    <script src="dressup.js"></script>
+    <script src="aden-cisterns.js"></script>
+    <script src="waffles.js"></script>
+    <script src="ohwow.js"></script>
+    <script src="supermarket.js"></script>
+    <script src="cinema.js"></script>
+    <script src="restaurant-joke.js"></script>
+    <script src="luxury-restaurant.js"></script>
+    <script src="flowers.js"></script>
+    <script src="farewell.js"></script>
+    <script src="magazine.js"></script>
+    <script src="characters.js"></script>
+    <script src="character-manager.js"></script>
+    <script src="engine.js"></script>
+    <script src="pwa.js"></script>
+
+</body>
+</html>

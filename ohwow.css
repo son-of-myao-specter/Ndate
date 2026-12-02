@@ -1,0 +1,663 @@
+/* =========================================
+   NOORY — OHWOW STORE SCENE
+   متجر OHWOW للأشياء اللطيفة والهدايا
+========================================= */
+
+.ohwow-scene {
+  direction: rtl;
+  width: 100%;
+  padding: 6px 0 24px;
+  animation: ohwowAppear 0.55s ease;
+}
+
+@keyframes ohwowAppear {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ohwow-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.ohwow-kicker {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #a96378;
+  margin-bottom: 6px;
+}
+
+.ohwow-header h2 {
+  font-size: 24px;
+  color: #5b3b46;
+  margin: 4px 0 8px;
+}
+
+.ohwow-brand-name {
+  font-family: Georgia, serif;
+  letter-spacing: 1px;
+  color: #9e4f68;
+}
+
+.ohwow-header p {
+  font-size: 13px;
+  color: #886c74;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* Store Interior Backdrop with Shelves & Characters */
+
+.ohwow-store-interior {
+  position: relative;
+  min-height: 275px;
+  border-radius: 24px;
+  overflow: hidden;
+  padding: 16px 14px 12px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(255, 232, 198, 0.65), transparent 45%),
+    radial-gradient(circle at 84% 20%, rgba(255, 206, 222, 0.5), transparent 50%),
+    linear-gradient(170deg, #fff5f7 0%, #f9e8ed 48%, #efe4dc 100%);
+  border: 1px solid #e7cfd6;
+  box-shadow: 0 12px 28px rgba(132, 82, 96, 0.14);
+}
+
+.ohwow-shelves-layer {
+  position: absolute;
+  top: 48px;
+  left: 12px;
+  right: 12px;
+  bottom: 0;
+  z-index: 1;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 10px;
+}
+
+.ohwow-shelf-row {
+  position: relative;
+  height: 36px;
+  border-bottom: 4px solid #c99d83;
+  border-radius: 0 0 8px 8px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(235, 207, 196, 0.25));
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  padding: 0 12px 3px;
+}
+
+.ohwow-shelf-props {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+}
+
+.ohwow-shelf-props svg {
+  width: 24px;
+  height: 24px;
+  opacity: 0.9;
+}
+
+.ohwow-interior-top {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ohwow-sign-pill {
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #7c3f54;
+  border: 1px solid #e4c5ce;
+  font-size: 11px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(122, 69, 86, 0.1);
+}
+
+.ohwow-shopping-pill {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(96, 55, 70, 0.78);
+  color: #fff6f8;
+  font-size: 11px;
+}
+
+.ohwow-characters-stage {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 16px;
+  min-height: 200px;
+  margin-top: 8px;
+}
+
+.ohwow-char-img {
+  display: block;
+  width: min(38%, 146px);
+  height: 196px;
+  object-fit: contain;
+  object-position: bottom center;
+  user-select: none;
+  -webkit-user-drag: none;
+  filter: drop-shadow(0 8px 12px rgba(78, 42, 54, 0.2));
+  animation: ohwowBrowsingBob 2.8s ease-in-out infinite;
+}
+
+.ohwow-char-img.ohwow-char-noor {
+  animation-delay: 0.4s;
+}
+
+@keyframes ohwowBrowsingBob {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-4px) scale(1.015);
+  }
+}
+
+/* Category Tabs */
+
+.ohwow-category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.ohwow-cat-btn {
+  border: 1px solid #e6cfd6;
+  border-radius: 999px;
+  padding: 8px 14px;
+  background: #fffdfb;
+  color: #654550;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ohwow-cat-btn.ohwow-is-active {
+  background: linear-gradient(135deg, #a65d6a, #c97d88);
+  border-color: #a65d6a;
+  color: #ffffff;
+  box-shadow: 0 5px 14px rgba(166, 93, 106, 0.2);
+}
+
+/* Products Grid */
+
+.ohwow-products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.ohwow-product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  padding: 12px 9px;
+  border-radius: 17px;
+  border: 1px solid #ead6dc;
+  background: #fffdfb;
+  color: #5b3b46;
+  font-family: inherit;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+.ohwow-product-card.ohwow-in-cart {
+  border-color: #b86c7c;
+  background: linear-gradient(155deg, #fff1f5, #fefaf6);
+  box-shadow: 0 0 0 2px rgba(184, 108, 124, 0.16), 0 8px 18px rgba(166, 93, 106, 0.11);
+  animation: ohwowCardPulse 0.32s ease;
+}
+
+@keyframes ohwowCardPulse {
+  0% { transform: scale(0.97); }
+  60% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+.ohwow-item-artwork {
+  width: 66px;
+  height: 66px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #fbf0f3, #f6eee6);
+  border: 1px solid #efe0e5;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.ohwow-item-artwork svg {
+  width: 52px;
+  height: 52px;
+  display: block;
+}
+
+.ohwow-product-card strong {
+  font-size: 13px;
+  color: #583843;
+}
+
+.ohwow-product-cat {
+  font-size: 10px;
+  color: #9e6b7a;
+  background: #f8ebef;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.ohwow-product-price {
+  font-size: 12px;
+  font-weight: bold;
+  color: #7d4757;
+}
+
+.ohwow-qty-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+
+.ohwow-qty-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #dfb9c2;
+  background: #fff4f7;
+  color: #8f4759;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: all 0.18s ease;
+}
+
+.ohwow-qty-btn:hover {
+  background: #a65d6a;
+  color: #ffffff;
+  border-color: #a65d6a;
+}
+
+.ohwow-qty-value {
+  min-width: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #583843;
+}
+
+.ohwow-add-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 6px 12px;
+  background: linear-gradient(135deg, #a65d6a, #c97d88);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.18s ease;
+}
+
+.ohwow-add-btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Gifts Section (Naji -> Noor & Noor -> Naji) */
+
+.ohwow-gifts-box {
+  padding: 16px 14px;
+  border-radius: 20px;
+  background: #fff8fa;
+  border: 1px solid #ead4dc;
+  margin-bottom: 20px;
+}
+
+.ohwow-gifts-box h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  color: #5c3c47;
+  text-align: center;
+}
+
+.ohwow-gifts-sub {
+  margin: 0 0 14px;
+  font-size: 12px;
+  color: #8c7078;
+  text-align: center;
+}
+
+.ohwow-gift-exchange-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.ohwow-gift-column {
+  padding: 12px 10px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #efe0e5;
+}
+
+.ohwow-gift-column-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.ohwow-gift-column-head img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: contain;
+  object-position: top center;
+  background: #fdf2f5;
+  border: 1px solid #ebd5dc;
+}
+
+.ohwow-gift-column-head strong {
+  display: block;
+  font-size: 13px;
+  color: #5e3d48;
+}
+
+.ohwow-gift-column-head small {
+  display: block;
+  font-size: 10px;
+  color: #9b6a79;
+}
+
+.ohwow-gift-options {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ohwow-gift-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid #ecd9df;
+  background: #fffdfd;
+  color: #5c3e48;
+  font-family: inherit;
+  font-size: 11px;
+  text-align: right;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ohwow-gift-btn.ohwow-gift-selected {
+  border-color: #a65d6a;
+  background: #f9eaee;
+  color: #873f4e;
+  font-weight: bold;
+}
+
+/* Cart & Summary Screen */
+
+.ohwow-summary-box {
+  padding: 16px 14px;
+  border-radius: 20px;
+  background: #fffaf9;
+  border: 1px solid #e9d6dc;
+  margin-bottom: 16px;
+}
+
+.ohwow-summary-box h3 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  color: #5c3c47;
+  text-align: center;
+}
+
+.ohwow-cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.ohwow-cart-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #efe0e4;
+  flex-wrap: wrap;
+}
+
+.ohwow-cart-row-info strong {
+  display: block;
+  font-size: 12px;
+  color: #593a45;
+}
+
+.ohwow-cart-row-info span {
+  font-size: 11px;
+  color: #8f7279;
+}
+
+.ohwow-cart-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ohwow-remove-item-btn {
+  border: 1px solid #ebd0d6;
+  border-radius: 9px;
+  padding: 5px 9px;
+  background: #fff4f6;
+  color: #9b5265;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.ohwow-gifts-summary-card {
+  padding: 12px;
+  border-radius: 15px;
+  background: #fdf2f5;
+  border: 1px solid #ebd5dc;
+  margin-bottom: 12px;
+}
+
+.ohwow-gifts-summary-card h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #6b414e;
+}
+
+.ohwow-gift-line {
+  font-size: 12px;
+  color: #5b3e48;
+  margin: 5px 0;
+  line-height: 1.65;
+}
+
+.ohwow-total-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #f8ecee;
+  color: #5b3a45;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.ohwow-total-bar strong {
+  font-size: 15px;
+  color: #8f4759;
+}
+
+.ohwow-checkout-btn {
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #a65d6a, #c97d88);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(166, 93, 106, 0.22);
+  transition: transform 0.2s ease;
+}
+
+.ohwow-checkout-btn:hover {
+  transform: translateY(-1px);
+}
+
+.ohwow-feedback {
+  min-height: 20px;
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 12px;
+  color: #8f4759;
+  line-height: 1.7;
+}
+
+.ohwow-completed-card {
+  margin-top: 14px;
+  padding: 15px 13px;
+  border-radius: 18px;
+  background: linear-gradient(155deg, #fff5f7, #fdfaf5);
+  border: 1px dashed #d69ba8;
+  text-align: center;
+  animation: ohwowAppear 0.45s ease;
+}
+
+.ohwow-completed-card h4 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: #6a3e4b;
+}
+
+.ohwow-completed-card p {
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: #7d6068;
+  line-height: 1.75;
+}
+
+.ohwow-next-btn {
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #6d4c58, #9c6273);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.ohwow-next-btn:hover {
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .ohwow-store-interior {
+    min-height: 245px;
+    padding: 14px 10px 10px;
+  }
+
+  .ohwow-characters-stage {
+    min-height: 180px;
+    gap: 8px;
+  }
+
+  .ohwow-char-img {
+    width: 44%;
+    height: 170px;
+  }
+
+  .ohwow-gift-exchange-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .ohwow-products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ohwow-dialogue-card {
+  padding: 13px 14px;
+  border-radius: 18px;
+  background: #fff8fa;
+  border: 1px solid #ead4dc;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ohwow-dialogue-line {
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: #ffffff;
+  border-right: 3px solid #c97d88;
+}
+
+.ohwow-speaker-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: bold;
+  color: #9e4f68;
+  margin-bottom: 3px;
+}
+
+.ohwow-dialogue-line p {
+  margin: 0;
+  font-size: 13px;
+  color: #5b3b46;
+  line-height: 1.8;
+}

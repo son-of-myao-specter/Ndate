@@ -1,0 +1,574 @@
+/* =========================================
+   NOORY — WAFFLES & SNOW CREAM SCENE
+   محل الوافل والكريم الثلجي
+========================================= */
+
+.waffles-scene {
+  direction: rtl;
+  width: 100%;
+  padding: 6px 0 24px;
+  animation: wafflesAppear 0.55s ease;
+}
+
+@keyframes wafflesAppear {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.waffles-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.waffles-kicker {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #a86c79;
+  margin-bottom: 6px;
+}
+
+.waffles-header h2 {
+  font-size: 24px;
+  color: #5a3a44;
+  margin: 4px 0 8px;
+}
+
+.waffles-header p {
+  font-size: 13px;
+  color: #896e75;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* Warm Romantic Waffle & Snow Cream Shop Backdrop */
+
+.waffles-shop-backdrop {
+  position: relative;
+  min-height: 270px;
+  border-radius: 24px;
+  overflow: hidden;
+  padding: 16px 14px 12px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 227, 184, 0.65), transparent 46%),
+    radial-gradient(circle at 82% 24%, rgba(255, 198, 212, 0.45), transparent 52%),
+    linear-gradient(170deg, #4b2f38 0%, #7d4c56 45%, #c4847c 80%, #edd1be 100%);
+  border: 1px solid #e3c4bc;
+  box-shadow: 0 12px 28px rgba(108, 66, 76, 0.16);
+}
+
+.waffles-shop-garland {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 44px;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 12% 38%, rgba(255, 240, 194, 0.85) 4px, transparent 14px),
+    radial-gradient(circle at 30% 56%, rgba(255, 214, 224, 0.85) 4px, transparent 14px),
+    radial-gradient(circle at 50% 42%, rgba(255, 240, 194, 0.85) 4px, transparent 14px),
+    radial-gradient(circle at 70% 56%, rgba(255, 214, 224, 0.85) 4px, transparent 14px),
+    radial-gradient(circle at 88% 38%, rgba(255, 240, 194, 0.85) 4px, transparent 14px);
+}
+
+.waffles-shop-counter {
+  position: absolute;
+  left: -6%;
+  right: -6%;
+  bottom: 0;
+  height: 68px;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(180deg, #7c4b3c 0%, #593328 100%);
+  border-top: 3px solid #f7e3d4;
+}
+
+.waffles-shop-top {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.waffles-shop-pill {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 250, 246, 0.9);
+  color: #5a3a44;
+  font-size: 11px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.waffles-posture-pill {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(65, 39, 46, 0.76);
+  color: #fff2eb;
+  font-size: 11px;
+}
+
+.waffles-characters-row {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 14px;
+  min-height: 205px;
+  margin-top: 8px;
+  padding-bottom: 6px;
+}
+
+.waffles-char-img {
+  display: block;
+  width: min(38%, 146px);
+  height: 200px;
+  object-fit: contain;
+  object-position: bottom center;
+  user-select: none;
+  -webkit-user-drag: none;
+  filter: drop-shadow(0 8px 12px rgba(34, 18, 22, 0.26));
+  transition: transform 0.3s ease;
+}
+
+.waffles-characters-row.waffles-is-seated .waffles-char-img {
+  transform: translateY(6px) scale(0.97);
+}
+
+.waffles-characters-row.waffles-is-standing .waffles-char-img {
+  transform: translateY(0) scale(1);
+}
+
+.waffles-posture-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.waffles-posture-btn {
+  flex: 1;
+  border: 1px solid #e7d1d6;
+  border-radius: 12px;
+  padding: 9px 12px;
+  background: #fffdfb;
+  color: #6c4a55;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.waffles-posture-btn.waffles-active {
+  background: #f8e7ec;
+  border-color: #c27d8d;
+  color: #914759;
+}
+
+/* Guest Tabs (Naji vs Noor) */
+
+.waffles-guest-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.waffles-guest-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 10px;
+  border-radius: 15px;
+  border: 1px solid #e7d3d8;
+  background: #fffdfb;
+  color: #64454f;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.waffles-guest-tab img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: contain;
+  object-position: top center;
+  background: #fdf2f4;
+  border: 1px solid #ebd5da;
+}
+
+.waffles-guest-tab.waffles-active {
+  background: linear-gradient(145deg, #fff1f4, #fdf7f4);
+  border-color: #b86c7c;
+  color: #8f4759;
+  box-shadow: 0 6px 16px rgba(166, 93, 106, 0.14);
+}
+
+/* Menu Items Grid */
+
+.waffles-section-box {
+  margin-bottom: 20px;
+}
+
+.waffles-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.waffles-section-head h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #5c3c47;
+}
+
+.waffles-section-head span {
+  font-size: 11px;
+  color: #997d84;
+}
+
+.waffles-items-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.waffles-item-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  padding: 12px 9px;
+  border-radius: 17px;
+  border: 1px solid #ead8dd;
+  background: #fffdfb;
+  color: #5a3a44;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+.waffles-item-card:hover {
+  transform: translateY(-2px);
+  border-color: #d69ba8;
+  background: #fff7f8;
+}
+
+.waffles-item-card.waffles-is-picked {
+  border-color: #b86c7c;
+  background: linear-gradient(155deg, #fff2f5, #fefaf6);
+  box-shadow: 0 0 0 2px rgba(184, 108, 124, 0.18), 0 8px 18px rgba(166, 93, 106, 0.12);
+  animation: wafflesPickPop 0.3s ease;
+}
+
+@keyframes wafflesPickPop {
+  0% { transform: scale(0.97); }
+  60% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+.waffles-art-box {
+  width: 66px;
+  height: 66px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #fbf0f2, #f6efe6);
+  border: 1px solid #efe0e3;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.waffles-art-box svg {
+  width: 54px;
+  height: 54px;
+  display: block;
+}
+
+.waffles-item-card strong {
+  font-size: 13px;
+  color: #583943;
+}
+
+.waffles-item-card small {
+  font-size: 10px;
+  color: #93787f;
+  line-height: 1.5;
+}
+
+.waffles-item-badge {
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #f7e6ea;
+  color: #9e586a;
+}
+
+.waffles-item-card.waffles-is-picked .waffles-item-badge {
+  background: #a65d6a;
+  color: #ffffff;
+}
+
+/* Toppings & Extras */
+
+.waffles-toppings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.waffles-topping-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 11px;
+  border-radius: 14px;
+  border: 1px solid #ead8dd;
+  background: #fffdfb;
+  color: #5c3d47;
+  font-family: inherit;
+  font-size: 12px;
+  text-align: right;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.waffles-topping-btn svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.waffles-topping-btn.waffles-is-picked {
+  border-color: #b86c7c;
+  background: #fff2f5;
+  color: #8f4759;
+  font-weight: bold;
+}
+
+/* Order Summary & Cart Controls */
+
+.waffles-summary-box {
+  padding: 16px 14px;
+  border-radius: 20px;
+  background: #fff9f9;
+  border: 1px solid #ead6dc;
+  margin-bottom: 16px;
+}
+
+.waffles-summary-box h3 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  color: #5c3c47;
+  text-align: center;
+}
+
+.waffles-summary-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.waffles-person-card {
+  padding: 12px 10px;
+  border-radius: 15px;
+  background: #ffffff;
+  border: 1px solid #efe0e4;
+}
+
+.waffles-person-card h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: #7c4a58;
+}
+
+.waffles-person-line {
+  font-size: 12px;
+  color: #593d46;
+  margin: 4px 0;
+  line-height: 1.6;
+}
+
+.waffles-person-toppings {
+  font-size: 11px;
+  color: #8d7279;
+  margin: 4px 0 8px;
+  line-height: 1.6;
+}
+
+.waffles-remove-btn {
+  border: 1px solid #ebd0d6;
+  border-radius: 9px;
+  padding: 5px 10px;
+  background: #fff4f6;
+  color: #9b5265;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.waffles-empty-note {
+  font-size: 11px;
+  color: #a68d93;
+  margin: 4px 0 6px;
+}
+
+/* Confirm & Confirmed Receipt */
+
+.waffles-confirm-btn {
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #a65d6a, #c97d88);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(166, 93, 106, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.waffles-confirm-btn:hover {
+  transform: translateY(-1px);
+}
+
+.waffles-feedback {
+  min-height: 20px;
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 12px;
+  color: #8f4759;
+  line-height: 1.7;
+}
+
+.waffles-receipt-card {
+  margin-top: 14px;
+  padding: 15px 13px;
+  border-radius: 18px;
+  background: linear-gradient(155deg, #fff5f7, #fdfaf5);
+  border: 1px dashed #d69ba8;
+  animation: wafflesAppear 0.45s ease;
+}
+
+.waffles-receipt-card h4 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  color: #6a3e4b;
+  text-align: center;
+}
+
+.waffles-receipt-row {
+  font-size: 12px;
+  color: #5c4149;
+  padding: 6px 8px;
+  margin-bottom: 6px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
+}
+
+.waffles-next-btn {
+  width: 100%;
+  margin-top: 8px;
+  border: none;
+  border-radius: 15px;
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #6d4c58, #9c6273);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.waffles-next-btn:hover {
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .waffles-shop-backdrop {
+    min-height: 240px;
+    padding: 14px 10px 10px;
+  }
+
+  .waffles-characters-row {
+    min-height: 180px;
+    gap: 8px;
+  }
+
+  .waffles-char-img {
+    width: 44%;
+    height: 170px;
+  }
+
+  .waffles-summary-columns,
+  .waffles-toppings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .waffles-items-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.waffles-dialogue-card {
+  padding: 13px 14px;
+  border-radius: 18px;
+  background: #fff8fa;
+  border: 1px solid #ead4dc;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.waffles-dialogue-line {
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: #ffffff;
+  border-right: 3px solid #c97d88;
+}
+
+.waffles-speaker-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: bold;
+  color: #9e4f68;
+  margin-bottom: 3px;
+}
+
+.waffles-dialogue-line p {
+  margin: 0;
+  font-size: 13px;
+  color: #5b3b46;
+  line-height: 1.8;
+}

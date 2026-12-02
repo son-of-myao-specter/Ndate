@@ -1,0 +1,1219 @@
+/* =========================================
+   NOORY — DESIGN SYSTEM
+========================================= */
+
+:root {
+
+    --cream: #F7F0E8;
+
+    --paper: #FFFAF4;
+
+    --rose: #C97D88;
+
+    --rose-dark: #A65D6A;
+
+    --sage: #849780;
+
+    --sage-light: #DCE5D8;
+
+    --gold: #C5A66A;
+
+    --ink: #4B3534;
+
+    --muted: #967F78;
+
+    --border: #E7D9CA;
+
+    --shadow:
+        0 30px 80px rgba(128, 98, 91, 0.10);
+
+}
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+
+    box-sizing: border-box;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
+    background: var(--cream);
+
+    color: var(--ink);
+
+    font-family: Arial, sans-serif;
+
+}
+
+
+/* =========================================
+   BACKGROUND
+========================================= */
+
+.ambient-background {
+
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 0;
+
+}
+
+
+.ambient-orb {
+
+    position: absolute;
+
+    width: 300px;
+
+    height: 300px;
+
+    border-radius: 50%;
+
+    filter: blur(100px);
+
+    opacity: 0.22;
+
+}
+
+
+.orb-one {
+
+    background: #D48B98;
+
+    top: 10%;
+
+    right: 10%;
+
+}
+
+
+.orb-two {
+
+    background: #9CBA9C;
+
+    bottom: 10%;
+
+    left: 10%;
+
+}
+
+
+.orb-three {
+
+    background: #E4BD8A;
+
+    top: 40%;
+
+    left: 40%;
+
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.topbar {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 25px 5%;
+
+}
+
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+}
+
+
+.brand-symbol {
+
+    width: 45px;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 50%;
+
+    color: var(--rose-dark);
+
+    font-size: 25px;
+
+    font-family: Georgia, serif;
+
+}
+
+
+.brand-info h2 {
+
+    font-size: 14px;
+
+    letter-spacing: 4px;
+
+    font-weight: 700;
+
+}
+
+
+.brand-info span {
+
+    display: block;
+
+    font-size: 11px;
+
+    color: var(--muted);
+
+    margin-top: 4px;
+
+}
+
+
+.top-actions {
+
+    display: flex;
+
+    gap: 10px;
+
+}
+
+
+.icon-button {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid var(--border);
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.6);
+
+    color: var(--ink);
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.icon-button:hover {
+
+    background: white;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.main-container {
+
+    position: relative;
+
+    z-index: 1;
+
+    width: min(1050px, 94%);
+
+    margin: 25px auto 50px;
+
+}
+
+
+/* =========================================
+   STORY CARD
+========================================= */
+
+.story-container {
+
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    min-height: 650px;
+
+    overflow: hidden;
+
+    border: 1px solid var(--border);
+
+    border-radius: 30px;
+
+    background: rgba(255, 250, 244, 0.88);
+
+    box-shadow: var(--shadow);
+
+    backdrop-filter: blur(20px);
+
+}
+
+
+/* =========================================
+   PROGRESS BAR
+========================================= */
+
+.story-progress {
+
+    position: absolute;
+
+    top: 25px;
+
+    right: 30px;
+
+    left: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    z-index: 5;
+
+}
+
+
+.scene-counter {
+
+    font-size: 12px;
+
+    color: var(--muted);
+
+    white-space: nowrap;
+
+}
+
+
+.progress-track {
+
+    flex: 1;
+
+    height: 4px;
+
+    background: #E9DDD2;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+}
+
+
+.progress-fill {
+
+    width: 0%;
+
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        var(--rose),
+        var(--gold)
+    );
+
+    border-radius: 20px;
+
+    transition: width 0.5s ease;
+
+}
+
+
+/* =========================================
+   VISUAL AREA
+========================================= */
+
+.scene-visual {
+
+    position: relative;
+
+    min-height: 650px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        #F4E2E0,
+        #F0E9DC 65%,
+        #DFE6D8
+    );
+
+}
+
+
+.visual-decoration {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.visual-circle {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255,255,255,0.7);
+
+}
+
+
+.circle-large {
+
+    width: 450px;
+
+    height: 450px;
+
+}
+
+
+.circle-small {
+
+    width: 330px;
+
+    height: 330px;
+
+}
+
+
+.character-stage {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 500px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.visual-caption {
+
+    position: absolute;
+
+    bottom: 30px;
+
+    z-index: 3;
+
+    font-size: 12px;
+
+    color: #80645F;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================
+   STORY CONTENT
+========================================= */
+
+.story-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    padding: 85px 45px 35px;
+
+}
+
+
+.story-eyebrow {
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    color: var(--rose-dark);
+
+    margin-bottom: 15px;
+
+}
+
+
+.story-content h1 {
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(30px, 4vw, 48px);
+
+    line-height: 1.5;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+}
+
+
+.story-content p {
+
+    font-size: 15px;
+
+    line-height: 2;
+
+    color: #806C66;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* =========================================
+   CHOICES
+========================================= */
+
+.choice-container {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+}
+
+
+.choice-button {
+
+    width: 100%;
+
+    padding: 16px 20px;
+
+    border: 1px solid #E3D2C7;
+
+    border-radius: 16px;
+
+    background: #FFFDF9;
+
+    color: var(--ink);
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    text-align: right;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.choice-button:hover {
+
+    transform: translateY(-3px);
+
+    border-color: var(--rose);
+
+    background: #FFF6F5;
+
+    box-shadow:
+        0 8px 25px rgba(184, 110, 121, 0.12);
+
+}
+
+
+.choice-button.primary {
+
+    background: var(--rose-dark);
+
+    color: white;
+
+    border-color: var(--rose-dark);
+
+    text-align: center;
+
+}
+
+
+.choice-button.primary:hover {
+
+    background: #914B58;
+
+}
+
+
+/* =========================================
+   INPUT AREA
+========================================= */
+
+.input-container {
+
+    width: 100%;
+
+}
+
+
+.story-input {
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    background: white;
+
+    color: var(--ink);
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    resize: vertical;
+
+    outline: none;
+
+}
+
+
+.story-input:focus {
+
+    border-color: var(--rose);
+
+    box-shadow:
+        0 0 0 3px rgba(201,125,136,0.12);
+
+}
+
+
+/* =========================================
+   FOOTER CONTROLS
+========================================= */
+
+.story-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-top: 30px;
+
+}
+
+
+.back-button {
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--muted);
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+}
+
+
+.back-button:disabled {
+
+    opacity: 0.3;
+
+    cursor: default;
+
+}
+
+
+.story-hint {
+
+    color: var(--muted);
+
+    font-size: 11px;
+
+}
+
+
+/* =========================================
+   SITE FOOTER
+========================================= */
+
+.site-footer {
+
+    position: relative;
+
+    z-index: 1;
+
+    text-align: center;
+
+    padding: 15px 20px 30px;
+
+    color: #9C827A;
+
+    font-size: 12px;
+
+}
+
+
+.site-footer span {
+
+    color: var(--rose);
+
+}
+
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+.story-container {
+
+    animation: entrance 0.7s ease;
+
+}
+
+
+@keyframes entrance {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+.fade-in {
+
+    animation: fadeIn 0.5s ease;
+
+}
+
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 760px) {
+
+    .topbar {
+
+        padding: 20px;
+
+    }
+
+
+    .main-container {
+
+        width: 94%;
+
+        margin-top: 10px;
+
+    }
+
+
+    .story-container {
+
+        grid-template-columns: 1fr;
+
+        min-height: auto;
+
+    }
+
+
+    .scene-visual {
+
+        min-height: 300px;
+
+    }
+
+
+    .character-stage {
+
+        min-height: 230px;
+
+    }
+
+
+    .circle-large {
+
+        width: 290px;
+
+        height: 290px;
+
+    }
+
+
+    .circle-small {
+
+        width: 210px;
+
+        height: 210px;
+
+    }
+
+
+    .story-content {
+
+        padding: 45px 25px 30px;
+
+    }
+
+
+    .story-content h1 {
+
+        font-size: 34px;
+
+    }
+
+
+    .story-progress {
+
+        top: 15px;
+
+        right: 20px;
+
+        left: 20px;
+
+    }
+
+
+    .visual-caption {
+
+        bottom: 18px;
+
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .story-content h1 {
+
+        font-size: 29px;
+
+    }
+
+
+    .story-content {
+
+        padding-right: 20px;
+
+        padding-left: 20px;
+
+    }
+
+}
+
+/* =========================================
+   OPENING CHOICE & EVASIVE BUTTON
+========================================= */
+
+.opening-choices-arena {
+    position: relative;
+}
+
+.opening-no-zone {
+    position: relative;
+    min-height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+}
+
+.opening-no-btn {
+    width: auto;
+    min-width: 140px;
+    text-align: center;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, background 0.2s ease;
+    touch-action: manipulation;
+    user-select: none;
+}
+
+.opening-feedback-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.opening-reply-card {
+    padding: 15px 16px;
+    border-radius: 16px;
+    background: #FFF4F6;
+    border: 1px solid #E2B9C3;
+    text-align: right;
+    animation: fadeIn 0.35s ease;
+}
+
+.opening-reply-card[hidden] {
+    display: none;
+}
+
+.opening-speaker-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: bold;
+    color: var(--rose-dark);
+    background: #FFFFFF;
+    border: 1px solid #EAD1D8;
+    padding: 2px 10px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+}
+
+.opening-reply-quote {
+    margin: 0 0 12px !important;
+    font-size: 15px !important;
+    font-weight: bold;
+    color: var(--ink) !important;
+    line-height: 1.8 !important;
+}
+
+.opening-proceed-btn {
+    margin-top: 4px;
+}
+
+.opening-escape-box {
+    padding: 10px 14px;
+    border-radius: 13px;
+    background: #FAF3EC;
+    border: 1px dashed #D8BEAA;
+    color: #7A5C56;
+    font-size: 13px;
+    text-align: center;
+    animation: fadeIn 0.25s ease;
+}
+
+.opening-escape-box[hidden] {
+    display: none;
+}
+
+/* =========================================
+   SYMBOLIC CONTRACT STYLING & CELEBRATION
+========================================= */
+
+.contract-wrapper {
+    width: 100%;
+    margin: 10px 0 18px;
+}
+
+.contract-paper {
+    position: relative;
+    overflow: hidden;
+    padding: 22px 18px;
+    border-radius: 22px;
+    background: linear-gradient(160deg, #FFFDF8, #FBF2E6);
+    border: 1px solid #DFC9AF;
+    box-shadow: 0 12px 28px rgba(112, 82, 58, 0.12);
+}
+
+.contract-celebration-layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 4;
+}
+
+.contract-spark {
+    position: absolute;
+    top: -12px;
+    font-size: 16px;
+    color: var(--rose-dark);
+    animation: contractSparkFall 1.6s ease-out forwards;
+}
+
+@keyframes contractSparkFall {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.6) rotate(0deg);
+    }
+    25% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(260px) scale(1.15) rotate(180deg);
+    }
+}
+
+.contract-decoration {
+    text-align: center;
+    color: var(--rose);
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.contract-header {
+    text-align: center;
+}
+
+.contract-kicker {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #A07B56;
+}
+
+.contract-header h2 {
+    font-size: 22px;
+    color: var(--ink);
+    margin: 6px 0;
+}
+
+.contract-header p {
+    font-size: 11px !important;
+    color: var(--muted) !important;
+    margin-bottom: 10px !important;
+}
+
+.contract-divider {
+    text-align: center;
+    color: var(--gold);
+    margin: 8px 0 14px;
+}
+
+.contract-introduction {
+    padding: 14px 13px;
+    border-radius: 15px;
+    background: #FFFFFF;
+    border: 1px solid #E8D7C3;
+    border-right: 4px solid var(--rose);
+    font-size: 14px !important;
+    font-weight: bold;
+    color: var(--ink) !important;
+    line-height: 1.9 !important;
+    margin-bottom: 14px !important;
+}
+
+.contract-name-area,
+.contract-message-area,
+.contract-signature-area {
+    margin-bottom: 13px;
+}
+
+.contract-name-area label,
+.contract-message-area label,
+.contract-signature-area label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #6B4D42;
+    margin-bottom: 6px;
+}
+
+.contract-name-area input,
+.contract-message-area textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border-radius: 12px;
+    border: 1px solid #DFCBB6;
+    background: #FFFFFF;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--ink);
+    outline: none;
+}
+
+.signature-frame {
+    width: 100%;
+    height: 115px;
+    border-radius: 14px;
+    border: 1px dashed #C8A888;
+    background: #FFFFFF;
+    overflow: hidden;
+}
+
+#contractSignature {
+    width: 100%;
+    height: 100%;
+    display: block;
+    touch-action: none;
+    cursor: crosshair;
+}
+
+.signature-actions {
+    margin-top: 6px;
+    text-align: left;
+}
+
+#clearSignature {
+    border: 1px solid #DFCBB6;
+    border-radius: 9px;
+    padding: 5px 11px;
+    background: #FFF9F2;
+    color: #7A5848;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.contract-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #EBDAC7;
+}
+
+.contract-date span {
+    display: block;
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.contract-date strong {
+    font-size: 12px;
+    color: var(--ink);
+}
+
+.contract-seal {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: 2px dashed #C7A479;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #9C7853;
+    transition: all 0.35s ease;
+}
+
+.contract-seal.sealed {
+    border-style: solid;
+    border-color: var(--rose-dark);
+    background: #FFF0F3;
+    color: var(--rose-dark);
+    transform: scale(1.08) rotate(-6deg);
+    box-shadow: 0 6px 16px rgba(166, 93, 106, 0.22);
+}
+
+.contract-status {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--rose-dark);
+    min-height: 18px;
+}

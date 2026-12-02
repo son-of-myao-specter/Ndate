@@ -1,0 +1,473 @@
+/* =========================================
+   NOORY — LUXURY RESTAURANT SCENE
+   المطعم الفاخر — أمسية عشاء رومانسية
+========================================= */
+
+.luxury-scene {
+  direction: rtl;
+  width: 100%;
+  padding: 6px 0 25px;
+  animation: luxuryAppear 0.55s ease;
+}
+
+@keyframes luxuryAppear {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.luxury-hero {
+  background: linear-gradient(145deg, #261c18, #573f30, #261c18);
+  color: #fff4df;
+  border-radius: 22px;
+  padding: 26px 15px;
+  text-align: center;
+  border: 1px solid #a58259;
+  margin-bottom: 18px;
+  box-shadow: 0 12px 26px rgba(48, 33, 24, 0.2);
+}
+
+.luxury-hero > span {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #dcc095;
+  margin-bottom: 6px;
+}
+
+.luxury-hero h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  margin: 6px 0;
+  color: #fff8ec;
+}
+
+.luxury-hero p {
+  font-size: 13px;
+  color: #eadac4;
+  margin: 0;
+  line-height: 1.8;
+}
+
+/* Fine Dining Hall, Characters & Table Setting */
+
+.luxury-dining-room {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  padding: 16px 14px 14px;
+  margin-bottom: 20px;
+  background:
+    radial-gradient(circle at 20% 18%, rgba(255, 214, 150, 0.34), transparent 45%),
+    radial-gradient(circle at 80% 18%, rgba(255, 194, 178, 0.28), transparent 48%),
+    linear-gradient(175deg, #2c1f1a 0%, #4d362a 48%, #73513e 100%);
+  border: 1px solid #b59167;
+  box-shadow: 0 14px 30px rgba(42, 28, 20, 0.22);
+}
+
+.luxury-dining-room.luxury-atm-romantic {
+  background:
+    radial-gradient(circle at 50% 24%, rgba(255, 198, 148, 0.42), transparent 55%),
+    linear-gradient(175deg, #2d1d22 0%, #523238 52%, #75484e 100%);
+}
+
+.luxury-dining-room.luxury-atm-luxury {
+  background:
+    radial-gradient(circle at 50% 20%, rgba(255, 226, 158, 0.45), transparent 55%),
+    linear-gradient(175deg, #241e18 0%, #4b3d2b 52%, #755e3e 100%);
+}
+
+.luxury-dining-room.luxury-atm-cozy {
+  background:
+    radial-gradient(circle at 50% 22%, rgba(255, 216, 176, 0.36), transparent 55%),
+    linear-gradient(175deg, #33221b 0%, #5c3e30 52%, #855b46 100%);
+}
+
+.luxury-room-top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.luxury-room-badge {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 247, 232, 0.9);
+  color: #4d3628;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.luxury-mood-controls {
+  display: flex;
+  gap: 6px;
+}
+
+.luxury-mood-btn {
+  border: 1px solid rgba(235, 206, 168, 0.5);
+  border-radius: 10px;
+  padding: 5px 10px;
+  background: rgba(255, 250, 242, 0.14);
+  color: #fff6e8;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.luxury-mood-btn.luxury-mood-active {
+  background: #d7b27d;
+  border-color: #ffe8c2;
+  color: #2b1d15;
+  font-weight: bold;
+}
+
+.luxury-seated-couple {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 14px;
+  min-height: 185px;
+  padding-bottom: 4px;
+}
+
+.luxury-char-img {
+  display: block;
+  width: min(37%, 136px);
+  height: 178px;
+  object-fit: contain;
+  object-position: bottom center;
+  user-select: none;
+  -webkit-user-drag: none;
+  filter: drop-shadow(0 8px 14px rgba(18, 10, 6, 0.42));
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.luxury-seated-couple.luxury-pose-warm .luxury-char-img {
+  transform: translateY(4px) scale(1.02);
+}
+
+.luxury-seated-couple.luxury-pose-toast .luxury-char-img.luxury-naji {
+  transform: translateY(2px) translateX(-4px) rotate(-1.5deg);
+}
+
+.luxury-seated-couple.luxury-pose-toast .luxury-char-img.luxury-noor {
+  transform: translateY(2px) translateX(4px) rotate(1.5deg);
+}
+
+/* Elegant Dinner Table Visuals (Candles, Roses, Mains, Desserts, Drinks) */
+
+.luxury-table-showcase {
+  position: relative;
+  z-index: 2;
+  margin-top: 8px;
+  padding: 13px 12px;
+  border-radius: 18px;
+  background: rgba(255, 250, 243, 0.94);
+  border: 1px solid #e3ccb0;
+  color: #4a3529;
+}
+
+.luxury-table-decor {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 8px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px dashed #e2cbb0;
+}
+
+.luxury-decor-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  font-size: 10px;
+  color: #7a5c46;
+}
+
+.luxury-decor-slot svg {
+  width: 30px;
+  height: 30px;
+}
+
+.luxury-table-plates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.luxury-guest-plate {
+  padding: 10px;
+  border-radius: 14px;
+  background: #fcf6ee;
+  border: 1px solid #ead8c3;
+}
+
+.luxury-guest-plate strong {
+  display: block;
+  font-size: 12px;
+  color: #6b4c35;
+  margin-bottom: 5px;
+}
+
+.luxury-guest-plate span {
+  display: block;
+  font-size: 11px;
+  color: #5c4638;
+  line-height: 1.55;
+}
+
+/* Draft Table Note */
+
+.luxury-draft-note {
+  padding: 13px 14px;
+  border-radius: 16px;
+  background: #fff9f2;
+  border: 1px solid #ead8c3;
+  margin-bottom: 20px;
+}
+
+.luxury-draft-note p {
+  margin: 0;
+  font-size: 12px;
+  color: #6f5646;
+  line-height: 1.8;
+}
+
+/* Menu Sections & Cards */
+
+.luxury-section {
+  margin-bottom: 24px;
+}
+
+.luxury-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.luxury-section-heading > span {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f4eadc;
+  color: #8f6b44;
+  font-weight: bold;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.luxury-section-heading h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #553e32;
+}
+
+.luxury-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.luxury-item {
+  background: #fffdfb;
+  border: 1px solid #ead8c5;
+  border-radius: 16px;
+  padding: 12px 7px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+  color: #4f3a2e;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.luxury-item:hover {
+  transform: translateY(-2px);
+  border-color: #c7a379;
+  background: #fff9f2;
+}
+
+.luxury-item.luxury-is-chosen {
+  background: linear-gradient(155deg, #fbf0e1, #fffdf9);
+  border-color: #a67c4e;
+  box-shadow: 0 0 0 2px rgba(166, 124, 78, 0.16);
+}
+
+.luxury-dish-art {
+  width: 54px;
+  height: 54px;
+  border-radius: 13px;
+  background: #faf3e8;
+  border: 1px solid #eee0ce;
+  display: grid;
+  place-items: center;
+}
+
+.luxury-dish-art svg {
+  width: 42px;
+  height: 42px;
+}
+
+.luxury-item strong {
+  font-size: 12px;
+  color: #493429;
+}
+
+.luxury-item-desc {
+  font-size: 10px;
+  color: #856c5c;
+  line-height: 1.45;
+}
+
+.luxury-item-price {
+  font-size: 11px;
+  font-weight: bold;
+  color: #8b6338;
+}
+
+.luxury-item small {
+  color: #9b7750;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.luxury-atmospheres {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.luxury-atmosphere {
+  border: 1px solid #ead8c5;
+  border-radius: 14px;
+  padding: 13px 14px;
+  text-align: right;
+  background: #fffdfb;
+  color: #574135;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.luxury-atmosphere.luxury-is-chosen {
+  background: #f8efe2;
+  border-color: #a67c4e;
+  color: #7c562e;
+  font-weight: bold;
+}
+
+/* Final Order Summary, Finale Moment & Next Button */
+
+.luxury-summary {
+  text-align: center;
+  background: linear-gradient(155deg, #fffaf2, #f7ece0);
+  border-radius: 22px;
+  padding: 22px 15px;
+  border: 1px solid #e2cbb0;
+}
+
+.luxury-summary h3 {
+  color: #875e34;
+  font-size: 20px;
+  margin: 0 0 10px;
+}
+
+.luxury-summary-card {
+  text-align: right;
+  background: #ffffff;
+  border: 1px solid #ebd9c3;
+  border-radius: 16px;
+  padding: 13px 14px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: #4f3a2e;
+}
+
+.luxury-finale-box {
+  padding: 12px;
+  border-radius: 15px;
+  background: #fdf3e7;
+  border: 1px dashed #c8a478;
+  margin-bottom: 16px;
+}
+
+.luxury-finale-box strong {
+  display: block;
+  font-size: 13px;
+  color: #754e27;
+  margin-bottom: 4px;
+}
+
+.luxury-finale-box p {
+  margin: 0;
+  font-size: 12px;
+  color: #6e5543;
+  line-height: 1.75;
+}
+
+.luxury-finish-btn {
+  width: 100%;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 23px;
+  background: linear-gradient(135deg, #8f653b, #c29968);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(143, 101, 59, 0.24);
+  transition: transform 0.2s ease;
+}
+
+.luxury-finish-btn:hover {
+  transform: translateY(-1px);
+}
+
+.luxury-feedback {
+  min-height: 20px;
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #8a562d;
+}
+
+@media (max-width: 600px) {
+  .luxury-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .luxury-table-plates {
+    grid-template-columns: 1fr;
+  }
+
+  .luxury-char-img {
+    height: 152px;
+    width: 44%;
+  }
+}

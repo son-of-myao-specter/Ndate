@@ -1,0 +1,402 @@
+/* =========================================
+   NOORY — ADEN CISTERNS SCENE
+   صهاربج عدن — جولة رومانسية سينمائية
+========================================= */
+
+.cisterns-scene {
+  direction: rtl;
+  width: 100%;
+  padding: 6px 0 24px;
+  animation: cisternsFadeIn 0.6s ease;
+}
+
+@keyframes cisternsFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cisterns-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.cisterns-kicker {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #8c6d56;
+  margin-bottom: 6px;
+}
+
+.cisterns-header h2 {
+  font-size: 24px;
+  color: #4f3a2e;
+  margin: 4px 0 8px;
+}
+
+.cisterns-header p {
+  font-size: 13px;
+  color: #7d6759;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* Romantic Cinematic Aden Cisterns Backdrop & Characters Stage */
+
+.cisterns-backdrop {
+  position: relative;
+  min-height: 280px;
+  border-radius: 24px;
+  overflow: hidden;
+  padding: 18px 14px 12px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background:
+    radial-gradient(circle at 22% 18%, rgba(255, 224, 178, 0.55), transparent 45%),
+    radial-gradient(circle at 82% 22%, rgba(244, 184, 178, 0.35), transparent 50%),
+    linear-gradient(175deg, #2d3e4e 0%, #5c6b73 42%, #b88b73 76%, #e7c2a3 100%);
+  border: 1px solid #d9be9f;
+  box-shadow: 0 14px 32px rgba(66, 48, 36, 0.16);
+}
+
+.cisterns-stone-arches {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse 95px 120px at 16% 62%, rgba(36, 28, 23, 0.36), transparent 72%),
+    radial-gradient(ellipse 110px 135px at 50% 56%, rgba(36, 28, 23, 0.28), transparent 75%),
+    radial-gradient(ellipse 95px 120px at 84% 64%, rgba(36, 28, 23, 0.36), transparent 72%);
+}
+
+.cisterns-water-reflection {
+  position: absolute;
+  left: -8%;
+  right: -8%;
+  bottom: 0;
+  height: 78px;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 50% 15%, rgba(164, 206, 214, 0.42), transparent 68%),
+    linear-gradient(180deg, rgba(116, 152, 156, 0.35), rgba(45, 58, 56, 0.85));
+  border-top: 1px solid rgba(255, 240, 218, 0.32);
+}
+
+.cisterns-top-meta {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cisterns-place-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 250, 242, 0.88);
+  color: #4f3a2e;
+  font-size: 11px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.cisterns-mode-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(54, 39, 34, 0.72);
+  color: #fff3e4;
+  font-size: 11px;
+  backdrop-filter: blur(4px);
+}
+
+.cisterns-couple-stage {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 14px;
+  min-height: 215px;
+  margin-top: 8px;
+  padding-bottom: 6px;
+  transition: transform 0.35s ease;
+}
+
+.cisterns-char {
+  display: block;
+  width: min(38%, 148px);
+  height: 205px;
+  object-fit: contain;
+  object-position: bottom center;
+  user-select: none;
+  -webkit-user-drag: none;
+  filter:
+    drop-shadow(0 10px 14px rgba(24, 17, 14, 0.28))
+    sepia(0.08)
+    brightness(1.03);
+  transition: transform 0.35s ease;
+}
+
+.cisterns-couple-stage.is-walking .cisterns-char.cisterns-naji {
+  animation: cisternsWalkLeft 2.4s ease-in-out infinite;
+}
+
+.cisterns-couple-stage.is-walking .cisterns-char.cisterns-noor {
+  animation: cisternsWalkRight 2.4s ease-in-out infinite;
+}
+
+.cisterns-couple-stage.is-standing .cisterns-char {
+  animation: cisternsStandCalm 0.45s ease both;
+}
+
+@keyframes cisternsWalkLeft {
+  0%, 100% {
+    transform: translateX(0) translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateX(-4px) translateY(-5px) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateX(0) translateY(0) rotate(0deg);
+  }
+  75% {
+    transform: translateX(4px) translateY(-4px) rotate(1.5deg);
+  }
+}
+
+@keyframes cisternsWalkRight {
+  0%, 100% {
+    transform: translateX(0) translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateX(4px) translateY(-4px) rotate(1.5deg);
+  }
+  50% {
+    transform: translateX(0) translateY(0) rotate(0deg);
+  }
+  75% {
+    transform: translateX(-4px) translateY(-5px) rotate(-1.5deg);
+  }
+}
+
+@keyframes cisternsStandCalm {
+  from {
+    transform: scale(0.98);
+  }
+  to {
+    transform: scale(1.02);
+  }
+}
+
+/* Mode Toggle & Dialogue Area */
+
+.cisterns-controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.cisterns-toggle-btn {
+  flex: 1;
+  border: 1px solid #dec7b4;
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: #fffdf9;
+  color: #5c4335;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cisterns-toggle-btn.is-active {
+  background: #f5e6e9;
+  border-color: #c27d8b;
+  color: #8f4757;
+}
+
+.cisterns-dialogue-box {
+  padding: 16px;
+  border-radius: 18px;
+  background: #fffaf5;
+  border: 1px solid #eadad0;
+  margin-bottom: 16px;
+  box-shadow: 0 6px 18px rgba(110, 82, 66, 0.06);
+}
+
+.cisterns-speaker-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.cisterns-avatar-chip {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #e4c7be;
+  background: #fdf2f0;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+.cisterns-avatar-chip img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  object-position: top center;
+}
+
+.cisterns-speaker-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.cisterns-speaker-meta strong {
+  font-size: 13px;
+  color: #563c32;
+}
+
+.cisterns-speaker-meta small {
+  font-size: 10px;
+  color: #967d70;
+}
+
+.cisterns-quote {
+  font-size: 13px;
+  color: #695044;
+  line-height: 1.9;
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fdf4ee;
+  border-right: 3px solid #c97d88;
+}
+
+.cisterns-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cisterns-choice-btn {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid #e5d2c7;
+  background: #ffffff;
+  color: #533b31;
+  font-family: inherit;
+  font-size: 12px;
+  text-align: right;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.cisterns-choice-btn:hover {
+  border-color: #c97d88;
+  background: #fff5f6;
+  transform: translateY(-1px);
+}
+
+.cisterns-choice-btn.cisterns-selected {
+  border-color: #a65d6a;
+  background: #f9eaee;
+  color: #873f4e;
+  font-weight: bold;
+}
+
+/* Next Stop CTA */
+
+.cisterns-next-card {
+  text-align: center;
+  padding: 18px 14px;
+  border-radius: 20px;
+  background: linear-gradient(150deg, #fff6f4, #f8ece8);
+  border: 1px dashed #dfb8c0;
+}
+
+.cisterns-next-card h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: #5e3f49;
+}
+
+.cisterns-next-card p {
+  margin: 0 0 14px;
+  font-size: 12px;
+  color: #887076;
+  line-height: 1.8;
+}
+
+.cisterns-go-waffles-btn {
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #a65d6a, #c97d88);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(166, 93, 106, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cisterns-go-waffles-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(166, 93, 106, 0.28);
+}
+
+.cisterns-feedback {
+  min-height: 20px;
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #8f4f5e;
+}
+
+@media (max-width: 600px) {
+  .cisterns-backdrop {
+    min-height: 245px;
+    padding: 14px 10px 10px;
+  }
+
+  .cisterns-couple-stage {
+    min-height: 185px;
+    gap: 8px;
+  }
+
+  .cisterns-char {
+    width: 44%;
+    height: 175px;
+  }
+
+  .cisterns-controls-bar {
+    flex-direction: column;
+  }
+}
